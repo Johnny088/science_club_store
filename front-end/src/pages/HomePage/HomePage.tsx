@@ -4,8 +4,8 @@ import test2 from '../../assets/test2.jpg';
 import test3 from '../../assets/test3.jpg';
 import test4 from '../../assets/test4.jpg';
 import test5 from '../../assets/test5.jpg';
-import leftArrow from '../../assets/left-arrow.png';
-import rightArrow from '../../assets/right-arrow.png';
+// import leftArrow from '../../assets/left-arrow.png';
+// import rightArrow from '../../assets/right-arrow.png';
 import { ArrowLeftIcon, ArrowRightIcon } from '@heroicons/react/24/outline';
 
 const photos = [
