@@ -5,3 +5,12 @@
   --color-buttons-bg: #1e1e1e;
   --color-buttons-text: #fff;
 }
+
+button {
+  cursor: pointer;
+}
+
+body {
+  width: 1440;
+  margin: 0 auto;
+}

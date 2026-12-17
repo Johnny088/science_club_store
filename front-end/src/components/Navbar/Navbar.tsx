@@ -3,8 +3,8 @@ import { ShoppingCartIcon } from '@heroicons/react/24/outline';
 import { GiftIcon } from '@heroicons/react/24/outline';
 export const Navbar = () => {
   return (
-    <nav className="bg-my-gray items-center pt-[34px] pb-6 flex">
-      <p className="text-[32px] font-bold leading-none tracking-normal ms-[92px] me-10">
+    <nav className="bg-my-gray items-center pt-8.5 pb-6 flex w-360 mx-auto mb-3.5">
+      <p className="text-[32px] font-bold leading-none tracking-normal ms-23 me-10">
         Logo
       </p>
       <button
@@ -14,7 +14,7 @@ export const Navbar = () => {
         Catalog
       </button>
       <form action="" className="flex me-12">
-        <input type="text" className="w-[500px] h-14 border border-black" />
+        <input type="text" className="w-125 h-14 border border-black" />
         <button
           className="Font-[Inter] font-normal text-[20px] leading-none 
         tracking-normal bg-buttons-bg text-buttons-text
