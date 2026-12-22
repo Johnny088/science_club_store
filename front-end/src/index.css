@@ -2,8 +2,10 @@
 
 @theme {
   --color-my-gray: #d9d9d9;
+  --color-my-white: #fff;
   --color-buttons-bg: #1e1e1e;
   --color-buttons-text: #fff;
+  --color-my-background: #ffeeaf;
 }
 
 button {
@@ -11,6 +13,10 @@ button {
 }
 
 body {
-  width: 1440;
+  max-width: 1440px;
   margin: 0 auto;
+}
+
+body {
+  background-color: var(--color-my-background);
 }

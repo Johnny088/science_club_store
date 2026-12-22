@@ -1,41 +1,68 @@
-import { UserIcon } from '@heroicons/react/24/outline';
-import { ShoppingCartIcon } from '@heroicons/react/24/outline';
-import { GiftIcon } from '@heroicons/react/24/outline';
+import logo from '../../assets/logo.png';
+import catalog from '../../assets/catalog.png';
+import catalogArrow from '../../assets/catalog_vector.png';
+import searchIcon from '../../assets/search_icon.png';
+import wishList from '../../assets/wish_list.png';
+import cart from '../../assets/cart.png';
+import loginIcon from '../../assets/login_icon.png';
+
 export const Navbar = () => {
   return (
-    <nav className="bg-my-gray items-center pt-8.5 pb-6 flex w-360 mx-auto mb-3.5">
-      <p className="text-[32px] font-bold leading-none tracking-normal ms-23 me-10">
-        Logo
-      </p>
-      <button
-        className=" Font-[Inter] font-normal text-[20px] leading-none tracking-normal
-       bg-buttons-bg text-buttons-text px-20 py-4"
+    <nav className="bg-my-white items-center pt-5 pb-6 flex w-360 mx-auto mb-3.5">
+      <img src={logo} alt="logo" className="ms-20 me-17.5" />
+
+      <div
+        className=" flex ps-4 pe-3 py-3.5
+       text-buttons-bg bg-buttons-text border items-center
+       shadow-[4px_4px_0_0_#000]"
       >
-        Catalog
-      </button>
-      <form action="" className="flex me-12">
-        <input type="text" className="w-125 h-14 border border-black" />
+        <span className="pe-3.5">
+          <img src={catalog} alt="catalog icon" className=" size-5 shrink-0" />
+        </span>
+        <p className="me-2.5 ">Каталог</p>
+        <span className="me-2.5">
+          <img
+            src={catalogArrow}
+            alt="arrow"
+            className="block w-4 h-auto shrink-0"
+          />
+        </span>
+      </div>
+      <form action="" className="flex me-12 relative">
+        <img
+          src={searchIcon}
+          alt="search icon"
+          className="block size-5 
+        pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 object-contain"
+        />
+        <input
+          type="text"
+          className="w-125 h-14 border border-black ps-13 text-[16px] font-bold"
+          placeholder="Я шукаю..."
+        />
         <button
-          className="Font-[Inter] font-normal text-[20px] leading-none 
-        tracking-normal bg-buttons-bg text-buttons-text
-        px-12 py-4
+          className="Font-[Inter] font-normal leading-none 
+        tracking-normal text-buttons-bg bg-buttons-text
+        px-12 py-4 border 
+        shadow-[4px_4px_0_0_#000]
+        text-[16px] 
         "
         >
-          Search
+          Шукати
         </button>
       </form>
-      <div className="flex">
+      <div className="flex items-center">
         <button className="flex flex-col items-center pe-7.5">
-          <GiftIcon className="size-6" />
-          Wishlist
+          <img src={wishList} alt="wish list" />
+          <p className="text-[16px] font-medium">Бажання</p>
         </button>
         <button className="flex flex-col items-center pe-7.5">
-          <ShoppingCartIcon className="size-6" />
-          Cart
+          <img src={cart} alt="cart" />
+          <p className="text-[16px] font-medium">Кошик</p>
         </button>
         <button className="flex flex-col items-center">
-          <UserIcon className="size-6" />
-          Login
+          <img src={loginIcon} alt="login icon" />
+          <p className="text-[16px] font-medium">Вхід</p>
         </button>
       </div>
     </nav>
