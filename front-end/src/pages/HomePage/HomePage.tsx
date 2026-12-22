@@ -4,9 +4,9 @@ import test2 from '../../assets/test2.jpg';
 import test3 from '../../assets/test3.jpg';
 import test4 from '../../assets/test4.jpg';
 import test5 from '../../assets/test5.jpg';
-// import leftArrow from '../../assets/left-arrow.png';
-// import rightArrow from '../../assets/right-arrow.png';
-import { ArrowLeftIcon, ArrowRightIcon } from '@heroicons/react/24/outline';
+import leftArrow from '../../assets/left_arrow.png';
+import rightArrow from '../../assets/right_arrow.png';
+// import { ArrowLeftIcon, ArrowRightIcon } from '@heroicons/react/24/outline';
 
 const photos = [
   { id: 0, photo: test1 },
@@ -68,7 +68,7 @@ export const HomePage = () => {
       <img
         src={currentHeroPhoto}
         alt="hero product photo"
-        className="h-144 w-360 object-cover"
+        className="h-144 w-7xl object-cover mx-auto mb-7.5"
       />
 
       <button
@@ -76,9 +76,9 @@ export const HomePage = () => {
         onClick={leftArrowHandler}
         disabled={heroSliderIndex === 0}
         aria-label="Previous slide"
-        className="absolute left-0 top-1/2 flex size-16 -translate-y-1/2 items-center justify-center rounded-full border border-black bg-white disabled:opacity-40"
+        className="absolute left-0 top-1/2 flex size-16 -translate-y-1/2 items-center justify-center rounded-full disabled:opacity-40"
       >
-        <ArrowLeftIcon className="size-6" />
+        <img src={leftArrow} alt="slide back" />
       </button>
 
       <button
@@ -86,21 +86,22 @@ export const HomePage = () => {
         onClick={rightArrowHandler}
         disabled={heroSliderIndex === photos.length - 1}
         aria-label="Next slide"
-        className="absolute right-0 top-1/2 flex size-16 -translate-y-1/2 items-center justify-center rounded-full border border-black bg-white disabled:opacity-40"
+        className="absolute right-0 top-1/2 flex size-16 -translate-y-1/2 
+        items-center justify-center rounded-full disabled:opacity-40"
       >
-        <ArrowRightIcon className="size-6" />
+        <img src={rightArrow} alt="slide forward" />
       </button>
 
       {/* dots */}
-      <div className="absolute bottom-4 left-1/2 flex -translate-x-1/2 gap-3">
+      <div className="flex justify-center gap-3 mx-auto">
         {photos.map((photo, index) => (
           <button
             key={photo.id}
             type="button"
             aria-label={`Go to slide ${index + 1}`}
             onClick={() => setHeroSliderIndex(index)}
-            className={`size-3 rounded-full ${
-              index === heroSliderIndex ? 'bg-black' : 'bg-black/40'
+            className={` size-6 rounded-full ${
+              index === heroSliderIndex ? 'bg-my-dot-pink' : 'bg-my-dot-orange'
             }`}
           />
         ))}
