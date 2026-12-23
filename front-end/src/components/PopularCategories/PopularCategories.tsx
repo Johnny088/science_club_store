@@ -43,7 +43,7 @@ export const PopularCategories = () => {
         <button
           onClick={() => setStart((prev) => prev + 1)}
           // disabled={Math.max(CATEGORIES.length / cardCount) <= start}
-          disabled={CATEGORIES.length - 1 === start}
+          disabled={CATEGORIES.length - cardCount <= start}
           className="disabled:opacity-40"
         >
           <img src={rightArrow} alt="right arrow" className="size-10 ms-5" />
