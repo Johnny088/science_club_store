@@ -8,6 +8,9 @@
   --color-my-background: #ffeeaf;
   --color-my-dot-pink: #8a38f5;
   --color-my-dot-orange: #ffd23f;
+  --color-card-bg: #cfe0f5;
+  --color-badge-new: #36d6a4;
+  --color-badge-sale: #f87171;
 }
 
 button {
