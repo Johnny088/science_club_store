@@ -5,11 +5,14 @@ import searchIcon from '../../assets/search_icon.png';
 import wishList from '../../assets/wish_list.png';
 import cart from '../../assets/cart.png';
 import loginIcon from '../../assets/login_icon.png';
+import { Link } from 'react-router-dom';
 
 export const Navbar = () => {
   return (
     <nav className="bg-my-white items-center pt-5 pb-6 flex w-360 mx-auto mb-3.5">
-      <img src={logo} alt="logo" className="ms-20 me-17.5" />
+      <Link to={'/'} className="cursor-pointer ms-20 me-17.5">
+        <img src={logo} alt="logo" />
+      </Link>
 
       <div
         className=" flex ps-4 pe-3 py-3.5
