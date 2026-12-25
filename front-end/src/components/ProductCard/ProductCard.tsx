@@ -55,7 +55,7 @@ export const ProductCard = ({ product }: ProductCardProps) => {
   } = product;
 
   return (
-    <article className="relative flex w-75.5 shrink-0 flex-col border-2 border-black bg-white shadow-[4px_4px_0_0_#000]">
+    <div className="relative flex w-75.5 shrink-0 flex-col border-2 border-black bg-white shadow-[4px_4px_0_0_#000]">
       <div className="relative h-52 shrink-0 overflow-hidden bg-white">
         {image && (
           <img src={image} alt={title} className="size-full object-cover" />
@@ -113,6 +113,6 @@ export const ProductCard = ({ product }: ProductCardProps) => {
           </button>
         </div>
       </div>
-    </article>
+    </div>
   );
 };
