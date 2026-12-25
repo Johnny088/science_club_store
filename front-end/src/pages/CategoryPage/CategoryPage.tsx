@@ -7,7 +7,7 @@ import { CATEGORIES } from '@/constants';
 import { NotFoundPage } from '@/components/NotFoundPage/NotFoundPage';
 
 import arrowTop from '../../assets/icons/arrow_top_icon.svg';
-import { useState } from 'react';
+// import { useState } from 'react';
 
 export const CategoryPage = () => {
   const { categoryId } = useParams<{ categoryId: string }>();
@@ -16,7 +16,7 @@ export const CategoryPage = () => {
 
   if (!category) return <NotFoundPage />;
 
-  const [filterPrice, setFilterPrice] = useState<boolean>(false);
+  // const [filterPrice, setFilterPrice] = useState<boolean>(false);
   return (
     <section className="mt-15 w-360">
       <div className="flex items-center mb-6 ms-20">
