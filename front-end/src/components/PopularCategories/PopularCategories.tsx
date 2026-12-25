@@ -31,12 +31,16 @@ export const PopularCategories = () => {
         <div className="mt-6 flex gap-6 mx-auto">
           {visible.map((category) => (
             <div
-              key={category}
+              key={category.id}
               className="flex flex-col items-center cursor-pointer"
             >
-              <img src={imgTest} alt={category} className="size-75.5 mb-9.5" />
+              <img
+                src={imgTest}
+                alt={category.name}
+                className="size-75.5 mb-9.5"
+              />
 
-              <p className="font-[600px] text-[24px]">{category}</p>
+              <p className="font-[600px] text-[24px]">{category.name}</p>
             </div>
           ))}
         </div>

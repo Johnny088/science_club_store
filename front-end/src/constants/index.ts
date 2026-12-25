@@ -1,12 +1,14 @@
-export const CATEGORIES = [
-  'Роботи на колесах',
-  'Роботи гусеничні',
-  'Роботи крокуючі',
-  'Роботи-маніпулятори',
-  'Робо-платформи',
-  'Міжплатні стійки',
-  'Шестерні',
-  'Колеса',
+import type { CategoryType } from '@/types';
+
+export const CATEGORIES: CategoryType[] = [
+  { id: 1, name: 'Роботи на колесах' },
+  { id: 2, name: 'Роботи гусеничні' },
+  { id: 3, name: 'Роботи крокуючі' },
+  { id: 4, name: 'Роботи-маніпулятори' },
+  { id: 5, name: 'Робо-платформи' },
+  { id: 6, name: 'Міжплатні стійки' },
+  { id: 7, name: 'Шестерні' },
+  { id: 8, name: 'Колеса' },
 ];
 
 export type ProductBadge = 'new' | 'sale';
@@ -21,6 +23,7 @@ export type Product = {
   reviews: number;
   badge?: string;
   badgeType?: ProductBadge;
+  categoryId: number;
 };
 
 const loremTitle =
@@ -37,6 +40,7 @@ export const NEW_ARRIVALS: Product[] = [
     reviews: 30,
     badge: 'NEW',
     badgeType: 'new',
+    categoryId: 1,
   },
   {
     id: 2,
@@ -47,6 +51,7 @@ export const NEW_ARRIVALS: Product[] = [
     reviews: 30,
     badge: 'NEW',
     badgeType: 'new',
+    categoryId: 1,
   },
   {
     id: 3,
@@ -57,6 +62,7 @@ export const NEW_ARRIVALS: Product[] = [
     reviews: 30,
     badge: 'NEW',
     badgeType: 'new',
+    categoryId: 1,
   },
   {
     id: 4,
@@ -67,6 +73,7 @@ export const NEW_ARRIVALS: Product[] = [
     reviews: 30,
     badge: 'NEW',
     badgeType: 'new',
+    categoryId: 1,
   },
   {
     id: 5,
@@ -77,6 +84,7 @@ export const NEW_ARRIVALS: Product[] = [
     reviews: 30,
     badge: 'NEW',
     badgeType: 'new',
+    categoryId: 1,
   },
   {
     id: 6,
@@ -87,6 +95,7 @@ export const NEW_ARRIVALS: Product[] = [
     reviews: 30,
     badge: 'NEW',
     badgeType: 'new',
+    categoryId: 1,
   },
 ];
 
@@ -100,6 +109,7 @@ export const BEST_OFFERS: Product[] = [
     reviews: 30,
     badge: '-20%',
     badgeType: 'sale',
+    categoryId: 1,
   },
   {
     id: 8,
@@ -110,6 +120,7 @@ export const BEST_OFFERS: Product[] = [
     reviews: 30,
     badge: '-20%',
     badgeType: 'sale',
+    categoryId: 1,
   },
   {
     id: 9,
@@ -120,6 +131,7 @@ export const BEST_OFFERS: Product[] = [
     reviews: 30,
     badge: '-20%',
     badgeType: 'sale',
+    categoryId: 1,
   },
   {
     id: 10,
@@ -130,6 +142,7 @@ export const BEST_OFFERS: Product[] = [
     reviews: 30,
     badge: '-20%',
     badgeType: 'sale',
+    categoryId: 1,
   },
   {
     id: 11,
@@ -140,6 +153,7 @@ export const BEST_OFFERS: Product[] = [
     reviews: 30,
     badge: '-20%',
     badgeType: 'sale',
+    categoryId: 1,
   },
   {
     id: 12,
@@ -150,5 +164,6 @@ export const BEST_OFFERS: Product[] = [
     reviews: 30,
     badge: '-20%',
     badgeType: 'sale',
+    categoryId: 1,
   },
 ];
