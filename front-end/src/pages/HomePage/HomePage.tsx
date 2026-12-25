@@ -9,6 +9,7 @@ import rightArrow from '../../assets/right_arrow.png';
 import { PopularCategories } from '@/components/PopularCategories/PopularCategories';
 import { ProductSlider } from '@/components/ProductSlider/ProductSlider';
 import { BEST_OFFERS, NEW_ARRIVALS } from '@/constants';
+
 // import { ArrowLeftIcon, ArrowRightIcon } from '@heroicons/react/24/outline';
 
 const photos = [

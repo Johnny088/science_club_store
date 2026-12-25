@@ -5,6 +5,7 @@ import leftArrow from '../../assets/left_arrow.png';
 import rightArrow from '../../assets/right_arrow.png';
 import imgTest from '../../assets/popular_test.webp';
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 
 const cardCount = 4;
 
@@ -30,9 +31,11 @@ export const PopularCategories = () => {
 
         <div className="mt-6 flex gap-6 mx-auto">
           {visible.map((category) => (
-            <div
+            <Link
+              to={`/category/${category.id}`}
               key={category.id}
               className="flex flex-col items-center cursor-pointer"
+              onClick={() => console.log(category.name)}
             >
               <img
                 src={imgTest}
@@ -41,7 +44,7 @@ export const PopularCategories = () => {
               />
 
               <p className="font-[600px] text-[24px]">{category.name}</p>
-            </div>
+            </Link>
           ))}
         </div>
         <button
