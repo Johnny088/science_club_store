@@ -3,6 +3,7 @@ import { Layout } from '../Layout/Layout';
 import { HomePage } from '@/pages/HomePage/HomePage';
 import { NotFoundPage } from '../NotFoundPage/NotFoundPage';
 import { CategoryPage } from '@/pages/CategoryPage/CategoryPage';
+import { ProductPage } from '@/pages/ProductPage/ProductPage';
 
 export const App = () => {
   return (
@@ -10,6 +11,7 @@ export const App = () => {
       <Route path="/" element={<Layout />}>
         <Route index element={<HomePage />} />
         <Route path="/category/:categoryId" element={<CategoryPage />} />
+        <Route path="/products/:productId" element={<ProductPage />} />
       </Route>
       <Route path="*" element={<NotFoundPage />} />
     </Routes>
