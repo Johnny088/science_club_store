@@ -1,6 +1,6 @@
 import homeIcon from '../../assets/icons/category_hero_icon.svg';
 import arrowIcon from '../../assets/icons/category_arrow.svg';
-import heart from '../../assets/icons/heart.svg';
+import { Icon } from '@/components/Icon';
 
 import { useParams } from 'react-router-dom';
 import { CATEGORIES } from '@/constants';
@@ -57,7 +57,7 @@ export const CategoryPage = () => {
       </div>
       <div className="flex mb-12.5 ms-20 justify-between me-20">
         <div className="flex items-center me-155">
-          <img src={heart} alt="heart" className="size-10 me-2.5" />
+          <Icon name="heart" className="size-10 me-2.5" />
           <h2 className="font-['Onest'] font-bold text-[32px] leading-none tracking-[0%]">
             {category.name}
           </h2>

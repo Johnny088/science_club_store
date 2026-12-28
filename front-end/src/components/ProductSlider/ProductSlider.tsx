@@ -1,7 +1,8 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import leftArrow from '../../assets/left_arrow.png';
 import rightArrow from '../../assets/right_arrow.png';
-import wishList from '../../assets/wish_list.png';
+import { Icon } from '@/components/Icon';
 import { ProductCard } from '../ProductCard/ProductCard';
 import type { Product } from '@/constants';
 
@@ -9,12 +10,16 @@ type ProductSliderProps = {
   title: string;
   products: Product[];
   visibleCount?: number;
+  actionLabel?: string;
+  actionTo?: string;
 };
 
 export const ProductSlider = ({
   title,
   products,
   visibleCount = 4,
+  actionLabel,
+  actionTo,
 }: ProductSliderProps) => {
   const [start, setStart] = useState(0);
   const maxStart = Math.max(0, products.length - visibleCount);
@@ -22,9 +27,17 @@ export const ProductSlider = ({
 
   return (
     <section className="mx-auto mb-14.5 w-360">
-      <div className="flex w-350 items-center">
-        <img src={wishList} alt="" className="ms-20 me-1 size-8" />
+      <div className="mx-20 flex items-center">
+        <Icon name="heart" className="me-1 size-8" />
         <h2 className="text-[32px] font-bold">{title}</h2>
+        {actionLabel && actionTo && (
+          <Link
+            to={actionTo}
+            className="ms-auto font-['Onest'] text-[16px] text-black underline-offset-4 hover:underline"
+          >
+            {actionLabel}
+          </Link>
+        )}
       </div>
 
       <div className="mt-6 flex items-center">
