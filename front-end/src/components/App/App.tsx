@@ -4,6 +4,8 @@ import { HomePage } from '@/pages/HomePage/HomePage';
 import { NotFoundPage } from '../NotFoundPage/NotFoundPage';
 import { CategoryPage } from '@/pages/CategoryPage/CategoryPage';
 import { ProductPage } from '@/pages/ProductPage/ProductPage';
+import { CartPage } from '@/pages/CartPage/CartPage';
+import { PaymentPage } from '@/pages/PaymentPage/PaymentPage';
 
 export const App = () => {
   return (
@@ -12,6 +14,8 @@ export const App = () => {
         <Route index element={<HomePage />} />
         <Route path="/category/:categoryId" element={<CategoryPage />} />
         <Route path="/products/:productId" element={<ProductPage />} />
+        <Route path="/cart" element={<CartPage />} />
+        <Route path="/payment" element={<PaymentPage />} />
       </Route>
       <Route path="*" element={<NotFoundPage />} />
     </Routes>
