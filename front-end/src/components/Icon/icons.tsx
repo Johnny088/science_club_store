@@ -252,6 +252,114 @@ export const ICON_MAP = {
       </>
     ),
   },
+
+  minus: {
+    viewBox: '0 0 24 24',
+    defaultFill: 'none',
+    defaultStroke: 'currentColor',
+    render: ({ fill, stroke }) => (
+      <path
+        d="M6 12h12"
+        fill={fill}
+        stroke={stroke}
+        strokeWidth="2.4"
+        strokeLinecap="round"
+      />
+    ),
+  },
+
+  plus: {
+    viewBox: '0 0 24 24',
+    defaultFill: 'none',
+    defaultStroke: 'currentColor',
+    render: ({ fill, stroke }) => (
+      <>
+        <path
+          d="M12 6v12"
+          fill={fill}
+          stroke={stroke}
+          strokeWidth="2.4"
+          strokeLinecap="round"
+        />
+        <path
+          d="M6 12h12"
+          fill={fill}
+          stroke={stroke}
+          strokeWidth="2.4"
+          strokeLinecap="round"
+        />
+      </>
+    ),
+  },
+
+  check: {
+    viewBox: '0 0 24 24',
+    defaultFill: 'none',
+    defaultStroke: 'currentColor',
+    render: ({ fill, stroke }) => (
+      <path
+        d="m5 12.5 4.5 4.5L19 7.5"
+        fill={fill}
+        stroke={stroke}
+        strokeWidth="2.6"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    ),
+  },
+
+  chevronDown: {
+    viewBox: '0 0 24 24',
+    defaultFill: 'none',
+    defaultStroke: 'currentColor',
+    render: ({ fill, stroke }) => (
+      <path
+        d="m5 9 7 7 7-7"
+        fill={fill}
+        stroke={stroke}
+        strokeWidth="2.4"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    ),
+  },
+
+  trash: {
+    viewBox: '0 0 24 24',
+    defaultFill: '#ffd23f',
+    defaultStroke: '#000',
+    render: ({ fill, stroke }) => (
+      <>
+        <path
+          d="M4.5 7h15"
+          stroke={stroke}
+          strokeWidth="2.2"
+          strokeLinecap="round"
+        />
+        <path
+          d="M9.2 7V4.9c0-.5.4-.9.9-.9h3.8c.5 0 .9.4.9.9V7"
+          fill="none"
+          stroke={stroke}
+          strokeWidth="2"
+          strokeLinejoin="round"
+        />
+        <path
+          d="m6.4 7.6.8 11.1c.1.9.8 1.5 1.7 1.5h6.2c.9 0 1.6-.6 1.7-1.5l.8-11.1H6.4Z"
+          fill={fill}
+          stroke={stroke}
+          strokeWidth="2"
+          strokeLinejoin="round"
+        />
+        <path
+          d="M10 11v5.5M14 11v5.5"
+          fill="none"
+          stroke={stroke}
+          strokeWidth="1.8"
+          strokeLinecap="round"
+        />
+      </>
+    ),
+  },
 } satisfies Record<string, IconDefinition>;
 
 export type IconName = keyof typeof ICON_MAP;

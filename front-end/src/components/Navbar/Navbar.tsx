@@ -59,10 +59,10 @@ export const Navbar = () => {
           <img src={wishList} alt="wish list" className="size-7.5" />
           <p className="text-[16px] font-medium">Бажання</p>
         </button>
-        <button className="flex flex-col items-center pe-7.5">
-          <img src={cart} alt="cart" className="size-7.5" />
+        <Link to="/cart" className="flex flex-col items-center pe-7.5">
+          <img src={cart} alt="" className="size-7.5" />
           <p className="text-[16px] font-medium">Кошик</p>
-        </button>
+        </Link>
         <button className="flex flex-col items-center">
           <img src={loginIcon} alt="login icon" className="size-7.5" />
           <p className="text-[16px] font-medium">Вхід</p>
